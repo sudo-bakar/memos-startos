@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository is archived.** Start9 now maintains the Memos package for
+> StartOS at <https://github.com/Start9Labs/memos-startos>. Open issues and pull
+> requests there. This copy is kept for its history and is frozen at 0.31.0
+> (October 2026).
+
 <p align="center">
   <img src="icon.png" alt="Memos Logo" width="21%">
 </p>
